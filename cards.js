@@ -17,7 +17,7 @@
  * apply — always confirm with the issuer.
  */
 
-const DATA_UPDATED = "November 2026";
+const DATA_UPDATED = "December 2026";
 
 // Issuer → brand color + short monogram for the logo badge.
 const ISSUERS = {
@@ -328,6 +328,7 @@ const CARDS = [
         "2026-Q2": { keys: ["dining", "home"], label: "Restaurants & home improvement stores" },
         "2026-Q3": { keys: ["gas", "transit", "airlines", "drugstores"], label: "Gas & EV charging, public transit, flights, drugstores" },
         "2026-Q4": { keys: ["entertainment", "dining", "utilities"], label: "Restaurants, entertainment (movies, concerts, live sports), utilities" },
+        "2027-Q1": { keys: ["groceries", "home", "department"], label: "Grocery stores (excl. Walmart & Target), home improvement stores, department stores" },
       },
     },
     note: "New cardholders: Discover matches all cash back earned in your first year.",
